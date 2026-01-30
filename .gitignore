@@ -1,0 +1,15 @@
+# Binaries
+/backend/bin/
+/backend/backend.exe
+/backend/backend
+
+# Tauri
+/frontend/src-tauri/target/
+
+# Node
+node_modules/
+.next/
+
+# IDE
+.vscode/
+.idea/
